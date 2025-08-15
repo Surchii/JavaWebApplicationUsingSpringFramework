@@ -13,4 +13,15 @@ public class GreetingController {
         model.put("Message", "Hello Kalle");
         return "greeting";
     }
+
+/*
+
+    @GetMapping("thyme")
+    public String thyme (Map<String,Object> model) {
+        model.put("Message", "Hello Thymeleaf");
+        return "thyme";
+    }
+*/
+
+
 }
